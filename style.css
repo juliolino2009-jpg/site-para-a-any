@@ -1,0 +1,159 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+text-align:center;
+background: linear-gradient(135deg,#8793f0,#fad0c4);
+color:white;
+padding:20px;
+}
+
+h1{
+font-size:40px;
+}
+
+span{
+color:#ff003c;
+}
+
+#contador{
+font-size:30px;
+margin:20px;
+color:#ff003c;
+font-weight:bold;
+}
+
+img{
+width:200%;
+max-width:300px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.mensagem{
+font-size:20px;
+max-width:400px;
+margin:auto;
+}
+
+.galeria{
+display:flex;
+overflow-x:auto;
+gap:15px;
+padding:20px;
+}
+
+.galeria img{
+height:250px;
+flex-shrink:0;
+border-radius:15px;
+}
+audio{
+    margin: 30px;
+}
+.galeria{
+display:flex;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+gap:20px;
+padding:20px;
+scroll-behavior:smooth;
+}
+
+.galeria img{
+height:220px;
+border-radius:15px;
+flex-shrink:0;
+scroll-snap-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+.galeria{
+display:flex;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+gap:20px;
+padding:20px;
+scroll-behavior:smooth;
+
+/* esconder barra */
+scrollbar-width:none;
+}
+
+.galeria::-webkit-scrollbar{
+display:none;
+}
+#mensagem{
+font-size:22px;
+max-width:500px;
+margin:auto;
+margin-top:20px;
+line-height:1.6;
+}
+.botao{
+background:#ff4d6d;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+margin-top:20px;
+}
+
+.botao:hover{
+background:#be60e3;
+}
+
+#galeria{
+display:none;
+}
+
+.galeria{
+display:flex;
+overflow-x:auto;
+gap:20px;
+padding:20px;
+scroll-snap-type:x mandatory;
+scrollbar-width:none;
+}
+
+.galeria::-webkit-scrollbar{
+display:none;
+}
+
+.galeria img{
+height:220px;
+border-radius:15px;
+flex-shrink:0;
+scroll-snap-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+.player{
+width:300px;
+margin:30px auto;
+display:flex;
+align-items:center;
+gap:15px;
+background:#181818;
+padding:15px;
+border-radius:20px;
+}
+
+.player button{
+background:#1db954;
+border:none;
+color:white;
+font-size:18px;
+width:40px;
+height:40px;
+border-radius:50%;
+cursor:pointer;
+}
+
+.player input{
+flex:1;
+}
+
+#tempo{
+color:white;
+font-size:14px;
+}
